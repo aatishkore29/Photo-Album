@@ -1,1 +1,8 @@
 node_modules/
+
+# Firebase
+.env
+firebase.js
+
+# Keep example file
+!.env.example
