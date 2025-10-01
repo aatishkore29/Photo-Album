@@ -95,10 +95,6 @@ Document fields:
 name: "first"
 createdAt: Current timestamp
 
-
-
-
-
 🎯 Running the Application
 
 Start the development server
